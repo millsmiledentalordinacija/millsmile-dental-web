@@ -117,3 +117,5 @@ a.floating{color:inherit}
 .team h2 em{font-style:normal;color:var(--green)}
 .lab-photo figcaption .placeholder-note{display:block;margin-top:4px;font-size:12px;letter-spacing:0;text-transform:none;color:#a14a12}
 .work-wide img{max-height:360px;object-fit:cover}
+/* Mobilni izbornik: podizbornik "Usluge" otvara se ispod i gura ostale stavke prema dolje. */
+@media(max-width:1100px){.links .dropdown-items{position:static;min-width:0;box-shadow:none;border-radius:0;padding:4px 0 4px 14px;margin-top:8px;border-left:2px solid #d8eee6}.links .dropdown-items a{padding:8px 10px}}
