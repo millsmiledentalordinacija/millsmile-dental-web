@@ -7,8 +7,8 @@ import {T} from '../../../i18n/pages.mjs';
 export async function getStaticPaths(){return (await getCollection('usluge_i18n')).map(item=>{const [lang,slug]=item.id.split('/');return {params:{lang,slug},props:{item}}})}
 const {item}=Astro.props;const {lang,slug}=Astro.params;const {Content}=await render(item);const c=T[lang].common;
 const d=item.data;const faq=d.faq||[];
-const url=`https://info-millsmiledental.com/${lang}/usluge/${slug}/`;
-const breadcrumbSchema={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:c.home,item:`https://info-millsmiledental.com/${lang}/`},{'@type':'ListItem',position:2,name:c.services,item:`https://info-millsmiledental.com/${lang}/#usluge`},{'@type':'ListItem',position:3,name:d.title,item:url}]};
+const url=`https://www.info-millsmiledental.com/${lang}/usluge/${slug}/`;
+const breadcrumbSchema={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:c.home,item:`https://www.info-millsmiledental.com/${lang}/`},{'@type':'ListItem',position:2,name:c.services,item:`https://www.info-millsmiledental.com/${lang}/#usluge`},{'@type':'ListItem',position:3,name:d.title,item:url}]};
 const isImplantology=slug==='implantologija';
 const faqSchema={'@context':'https://schema.org','@type':'FAQPage',inLanguage:lang,mainEntity:faq.map(({q,a})=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
 ---

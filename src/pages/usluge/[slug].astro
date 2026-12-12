@@ -33,7 +33,7 @@ const prostheticsFaq=[
 {q:'Mogu li se protetski radovi postaviti na implantate?',a:'Da, implantati mogu biti oslonac za pojedinačne krunice, mostove i određene vrste nadoknade cijele čeljusti. Više o tome možete pročitati na stranici Implantologija i All-on-X.'}
 ];
 
-const breadcrumbSchema={ '@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement:[{ '@type':'ListItem',position:1,name:'Početna',item:'https://info-millsmiledental.com/' },{ '@type':'ListItem',position:2,name:'Usluge',item:'https://info-millsmiledental.com/#usluge' },{ '@type':'ListItem',position:3,name:item.data.title,item:`https://info-millsmiledental.com/usluge/${item.id}/` }] };
+const breadcrumbSchema={ '@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement:[{ '@type':'ListItem',position:1,name:'Početna',item:'https://www.info-millsmiledental.com/' },{ '@type':'ListItem',position:2,name:'Usluge',item:'https://www.info-millsmiledental.com/#usluge' },{ '@type':'ListItem',position:3,name:item.data.title,item:`https://www.info-millsmiledental.com/usluge/${item.id}/` }] };
 
 const implantFaq=[
 {q:'Koliko je bolna ugradnja zubnog implantata?',a:'Ugradnja implantata najčešće se izvodi u lokalnoj anesteziji, pa tijekom zahvata ne biste trebali osjećati bol. Nakon zahvata mogući su oteklina, osjetljivost i nelagoda, koje se obično postupno smanjuju tijekom nekoliko dana.'},
@@ -44,7 +44,7 @@ const implantFaq=[
 {q:'Koliko traje oporavak nakon All-on-X zahvata?',a:'Početna oteklina i osjetljivost obično se postupno smanjuju tijekom prvih dana. Cijeljenje i povezivanje implantata s kosti traju dulje, a tijekom oporavka važno je pridržavati se uputa i dolaziti na kontrole.'}
 ];
 const faqSchema = { '@context':'https://schema.org', '@type':'FAQPage', mainEntity:implantFaq.map(({q,a})=>({ '@type':'Question', name:q, acceptedAnswer:{ '@type':'Answer', text:a } })) };
-const serviceSchema = { '@context':'https://schema.org', '@type':'Service', name:'Implantologija i All-on-X', serviceType:'Dentalna implantologija', url:'https://info-millsmiledental.com/usluge/implantologija/', provider:{ '@id':'https://info-millsmiledental.com/#ordinacija' }, areaServed:{ '@type':'City', name:'Zagreb' } };
+const serviceSchema = { '@context':'https://schema.org', '@type':'Service', name:'Implantologija i All-on-X', serviceType:'Dentalna implantologija', url:'https://www.info-millsmiledental.com/usluge/implantologija/', provider:{ '@id':'https://www.info-millsmiledental.com/#ordinacija' }, areaServed:{ '@type':'City', name:'Zagreb' } };
 
 ---
 <Inner title={item.data.seo_title} description={item.data.description}>
