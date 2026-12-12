@@ -13,7 +13,7 @@ faq:
   - q: "Ali je krvavenje dlesni med ščetkanjem normalno?"
     a: "Krvavenje je lahko znak vnetja ali drugih težav z dlesnimi. Če se ponavlja, priporočamo zobozdravstveni pregled."
   - q: "Ali profesionalno čiščenje zadostuje brez vsakodnevne higiene?"
-    a: "Ne. Profesionalna higiena dopolnjuje redno ščetkanje, čiščenje medzobnih prostorov in individualna priporočila za domačo nego."
+    a: "Ne. Profesionalno čiščenje je le dopolnilo vsakodnevni negi. Osnova sta redno ščetkanje zob in čiščenje medzobnih prostorov doma, v ordinaciji pa boste dobili priporočila, prilagojena vašim zobem in dlesnim."
 ---
 
 ## Zakaj so preventivni pregledi pomembni?

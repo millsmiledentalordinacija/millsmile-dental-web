@@ -13,7 +13,7 @@ faq:
   - q: "Is bleeding gums during brushing normal?"
     a: "Bleeding can be a sign of inflammation or other gum problems. If it keeps happening, a dental examination is recommended."
   - q: "Is professional cleaning enough without daily hygiene?"
-    a: "No. Professional hygiene complements regular brushing, cleaning between the teeth and individual recommendations for home care."
+    a: "No. Professional cleaning only complements your daily care. The basis is regular brushing and cleaning between the teeth at home, and at the practice you will receive recommendations tailored to your teeth and gums."
 ---
 
 ## Why are preventive check-ups important?

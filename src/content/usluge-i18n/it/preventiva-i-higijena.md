@@ -13,7 +13,7 @@ faq:
   - q: "Il sanguinamento delle gengive durante lo spazzolamento è normale?"
     a: "Il sanguinamento può essere segno di infiammazione o di altri problemi gengivali. Se si ripete, è consigliata una visita odontoiatrica."
   - q: "La pulizia professionale basta senza l'igiene quotidiana?"
-    a: "No. L'igiene professionale integra lo spazzolamento regolare, la pulizia degli spazi interdentali e i consigli individuali per la cura a casa."
+    a: "No. La pulizia professionale è solo un complemento della cura quotidiana. La base sono lo spazzolamento regolare e la pulizia degli spazi interdentali a casa; in studio riceverà consigli adatti ai Suoi denti e alle Sue gengive."
 ---
 
 ## Perché sono importanti le visite di prevenzione?

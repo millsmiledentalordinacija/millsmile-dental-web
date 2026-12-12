@@ -13,7 +13,7 @@ faq:
   - q: "Ist Zahnfleischbluten beim Putzen normal?"
     a: "Bluten kann ein Zeichen einer Entzündung oder anderer Zahnfleischprobleme sein. Tritt es wiederholt auf, wird eine zahnärztliche Untersuchung empfohlen."
   - q: "Reicht die professionelle Reinigung ohne tägliche Hygiene aus?"
-    a: "Nein. Die professionelle Hygiene ergänzt das regelmäßige Putzen, die Reinigung der Zahnzwischenräume und individuelle Empfehlungen für die Pflege zu Hause."
+    a: "Nein. Die professionelle Reinigung ergänzt die tägliche Pflege nur. Grundlage sind regelmäßiges Zähneputzen und die Reinigung der Zahnzwischenräume zu Hause; in der Praxis erhalten Sie Empfehlungen, die auf Ihre Zähne und Ihr Zahnfleisch abgestimmt sind."
 ---
 
 ## Warum sind Vorsorgeuntersuchungen wichtig?
