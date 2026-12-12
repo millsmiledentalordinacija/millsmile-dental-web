@@ -11,7 +11,7 @@ Redoviti stomatološki pregledi pomažu pravovremenom prepoznavanju karijesa, bo
 
 ## Profesionalna oralna higijena
 
-Profesionalno uklanjanje zubnog kamenca i naslaga nadopunjuje svakodnevno četkanje i čišćenje međuzubnih prostora. Postupak i učestalost prilagođavaju se stanju Vaših zuba i desni.
+Profesionalno uklanjanje zubnog kamenca i naslaga dopunjuje svakodnevno četkanje i čišćenje međuzubnih prostora. Postupak i učestalost prilagođavaju se stanju Vaših zuba i desni.
 
 ## Svakodnevna njega zuba i desni
 
