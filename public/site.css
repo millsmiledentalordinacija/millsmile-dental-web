@@ -133,3 +133,12 @@ a.floating{color:inherit}
 @media(max-width:1280px) and (min-width:761px){.logo{width:220px}}
 /* Mobilni izbornik: podizbornik "Usluge" otvara se ispod i gura ostale stavke prema dolje. */
 @media(max-width:1280px){.links .dropdown-items{position:static;min-width:0;box-shadow:none;border-radius:0;padding:4px 0 4px 14px;margin-top:8px;border-left:2px solid #d8eee6}.links .dropdown-items a{padding:8px 10px}}
+
+/* Društvene mreže (kontakt i podnožje) */
+.social-links{display:flex;flex-wrap:wrap;gap:10px 22px}
+.social-links a{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-weight:600}
+.social-links a:hover{color:var(--green)}
+.social-links svg{color:var(--green)}
+.footer-social{display:flex;gap:10px}
+.footer-social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);color:var(--ink)}
+.footer-social a:hover{color:var(--green);border-color:var(--green)}
