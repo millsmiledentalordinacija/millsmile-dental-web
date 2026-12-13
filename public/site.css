@@ -32,21 +32,113 @@
 .appointment .kicker{color:#078e75}
 .appointment:after{border-color:#b2ddcd;box-shadow:0 0 0 70px #ffffff45,0 0 0 140px #ffffff30}
 
-/* Galerija stvarnih radova */
-.works{background:#fff}.works-intro{max-width:690px;color:var(--muted);line-height:1.7;margin:0 0 28px}.works-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.work-card{margin:0;background:#f7f8f5;border:1px solid var(--line);border-radius:20px;overflow:hidden}.work-card img{width:100%;height:320px;object-fit:contain;background:#e9eeea;display:block}.work-card figcaption{padding:16px 20px;font-weight:700}.work-card figcaption small{display:block;margin-top:5px;font-weight:400;color:var(--muted);line-height:1.5}.works-note{font-size:13px;color:var(--muted);margin-top:20px;line-height:1.6}@media(max-width:700px){.works-grid{grid-template-columns:1fr}.work-card img{height:auto;max-height:400px;object-fit:contain}}
 
 
 .photo-showcase{background:#f6faf8}.photo-showcase h2{max-width:750px}.showcase-intro{color:#617474;margin:16px 0 28px}.photo-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}.photo-grid figure{margin:0;overflow:hidden;border-radius:20px;background:white;box-shadow:0 8px 28px rgba(16,52,57,.08)}.photo-grid img{width:100%;height:300px;object-fit:cover;display:block}.photo-grid figure:nth-child(3) img{object-position:center}.photo-grid figcaption{padding:17px 20px;color:#143a42;font-weight:650}.preview-form{max-width:780px;margin:30px auto 0;text-align:left;padding:28px;background:white;border-radius:22px;box-shadow:0 15px 45px rgba(7,40,47,.1);color:#193b42}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.preview-form label{display:block;font-weight:600;font-size:14px;margin-bottom:16px}.preview-form input,.preview-form select,.preview-form textarea{box-sizing:border-box;width:100%;border:1px solid #d6e3df;border-radius:10px;background:#fbfdfc;padding:14px;margin-top:8px;font:inherit;color:#26464b}.preview-form button:disabled{opacity:.65;cursor:not-allowed}.preview-note{font-size:13px!important;color:#6b7e7e!important;margin:15px 0 0!important}.hero .photo-frame img{object-fit:cover!important;object-position:center!important}@media(max-width:760px){.photo-grid{grid-template-columns:1fr 1fr}.photo-grid .photo-feature{grid-column:1/-1}.photo-grid img{height:220px}.form-grid{grid-template-columns:1fr}.preview-form{padding:18px}.photo-showcase h2{font-size:clamp(30px,8vw,46px)}}
 
-/* Galerija stvarnih radova */
-.works{background:#fff}.works-intro{max-width:690px;color:var(--muted);line-height:1.7;margin:0 0 28px}.works-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.work-card{margin:0;background:#f7f8f5;border:1px solid var(--line);border-radius:20px;overflow:hidden}.work-card img{width:100%;height:320px;object-fit:contain;background:#e9eeea;display:block}.work-card figcaption{padding:16px 20px;font-weight:700}.work-card figcaption small{display:block;margin-top:5px;font-weight:400;color:var(--muted);line-height:1.5}.works-note{font-size:13px;color:var(--muted);margin-top:20px;line-height:1.6}@media(max-width:700px){.works-grid{grid-template-columns:1fr}.work-card img{height:auto;max-height:400px;object-fit:contain}}
 
 
 /* dodatne stranice */
 .subpage{padding:85px 0 100px;min-height:65vh}.subpage h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.1;margin:16px 0 24px}.subpage p,.subpage li{max-width:72ch;line-height:1.85}.subpage .intro{font-size:1.15rem;color:#45636b}.subgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:35px}.subcard{border:1px solid #d8e6e4;border-radius:18px;padding:26px;background:white;text-decoration:none;color:#173443}.subcard:hover{border-color:#49a995}.dropdown{position:relative}.dropdown>summary{cursor:pointer;list-style:none}.dropdown>summary::-webkit-details-marker{display:none}.dropdown-items{position:absolute;z-index:30;top:100%;left:0;min-width:230px;background:white;box-shadow:0 12px 40px #1234;border-radius:14px;padding:12px}.dropdown-items a{display:block;padding:9px 12px;color:#153742;text-decoration:none}.dropdown-items a:hover{background:#eef8f5}.blogimg{width:100%;height:190px;object-fit:cover;border-radius:12px}.subpage img.feature{max-width:100%;border-radius:18px;max-height:420px;object-fit:cover}.legal-note{font-size:.85rem;color:#52636b}.cms-banner{padding:15px;background:#eff8f5;border-radius:12px}
 
 .home-faq{background:#f6faf8}.home-faq-list{max-width:920px;border-top:1px solid #d6e5de}.home-faq-list details{border-bottom:1px solid #d6e5de}.home-faq-list summary{list-style:none;cursor:pointer;padding:23px 4px;display:flex;align-items:center;justify-content:space-between;gap:18px;font-weight:750;color:#153d49;font-size:18px}.home-faq-list summary::-webkit-details-marker{display:none}.home-faq-list summary span{font-size:26px;font-weight:400;color:#078e75;line-height:1}.home-faq-list details[open] summary span{transform:rotate(45deg)}.home-faq-list details p{max-width:780px;margin:0 0 24px;padding:0 28px 0 4px;color:#526c6b;line-height:1.8}.home-faq-more{margin:26px 0 0}.home-faq-more a{color:#078e75;font-weight:750;text-decoration:underline;text-underline-offset:4px}@media(max-width:540px){.home-faq-list summary{font-size:16px;padding:19px 2px}}
-/* Mobilni izbornik: podizbornik "Usluge" otvara se ispod i gura ostale stavke prema dolje, umjesto da ih prekriva. */
-@media(max-width:760px){.links .dropdown-items{position:static;min-width:0;box-shadow:none;border-radius:0;padding:4px 0 4px 14px;margin-top:8px;border-left:2px solid #d8eee6}.links .dropdown-items a{padding:8px 10px}}
-/* Ukrasni okvir u sekciji "Naš pristup" širio je stranicu na mobitelu. */
+
+/* Ispravci nakon pregleda (studeni 2026) */
+/* Fontovi: učitavaju se iz paketa @fontsource-variable (Layout.astro); lokalni nazivi ostaju kao zamjena. */
+body{font-family:'DM Sans Variable','DM Sans',Arial,sans-serif}
+h1,h2,h3,.floating strong,.step .count,.lab-center{font-family:'Manrope Variable',Manrope,Arial,sans-serif}
+/* Ukrasni okvir uz fotografiju u sekciji "Naš pristup" širio je stranicu na mobitelu. */
 .statement{overflow:hidden}
+/* Naslovi sekcija "Zavirite u Mill&Smile Dental" i "Naši radovi" usklađeni s ostalim naslovima. */
+.photo-showcase h2,.works h2{margin:20px 0 0;font-size:clamp(39px,4vw,62px);line-height:1.13;letter-spacing:-.065em;font-weight:700;max-width:750px}
+.photo-showcase h2 em,.works h2 em{font-style:normal;color:var(--green)}
+.works .works-intro{margin-top:22px}
+@media(max-width:760px){.photo-showcase h2,.works h2{font-size:clamp(32px,8.5vw,46px)}}
+/* Zaglavlje podstranica jednako kao na naslovnici */
+.subpage-main{padding-top:40px}
+/* Na tabletima i manjim prijenosnim računalima navigacija je predugačka i sabija logotip: izbornik ☰ od 1100 px. */
+@media(max-width:1100px){.logo{flex-shrink:0}.links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:20px 25px 25px;box-shadow:0 15px 22px #082b3a18;flex-direction:column;align-items:stretch;gap:17px}.links.open{display:flex}.menu{display:block}}
+@media(max-width:1100px) and (min-width:761px){.logo{width:220px}}
+
+/* ===== Dorada naslovnice (studeni 2026) ===== */
+/* Uvod: topliji ton, mirniji naslov, ordinacija i laboratorij odmah vidljivi */
+.hero,.contact{background:#f6f3ee}
+@media(min-width:761px){.hero h1{font-size:clamp(50px,5.6vw,84px);letter-spacing:-.06em}}
+.hero-actions{margin:35px 0 30px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:540px}
+.duo-card{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid #e3ebe6;border-radius:14px;padding:17px 19px;transition:border-color .2s,transform .2s}
+.duo-card:hover{border-color:var(--green);transform:translateY(-2px)}
+.duo-card strong{font-family:'Manrope Variable',Manrope,Arial,sans-serif;font-size:16px;letter-spacing:-.02em}
+.duo-card span{font-size:13.5px;line-height:1.5;color:#4f686a}
+.duo-lab{background:var(--mint);border-color:#c8e3d8}
+.duo-lab span{color:#2f5355}
+a.floating{color:inherit}
+.floating strong{font-size:18px;letter-spacing:-.03em}
+@media(max-width:400px){.duo{grid-template-columns:1fr}}
+
+/* Laboratorij: stvarne fotografije umjesto grafike s logotipom */
+.lab-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.lab-photo{margin:0;border-radius:16px;overflow:hidden;background:#fff;border:1px solid #d6e8df}
+.lab-photo img{display:block;width:100%;height:230px;object-fit:cover}
+.lab-photo-main{grid-column:1/-1}
+.lab-photo-main img{height:300px}
+.lab-photo figcaption{padding:12px 15px 14px;font-size:13.5px;line-height:1.45;color:#35585a}
+.lab-photo figcaption span{display:block;margin-bottom:3px;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#067a65}
+.lab-photo-empty{height:230px;display:grid;place-items:center;text-align:center;background:#eef6f2;color:#35585a;font-weight:700;font-size:14px;line-height:1.5;padding:16px}
+.lab-photo-empty small{font-weight:400}
+@media(max-width:540px){.lab-photos{grid-template-columns:1fr}.lab-photo img,.lab-photo-main img,.lab-photo-empty{height:220px}}
+
+/* Naš tim */
+.team{background:#fff}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.team-card{background:#f7f8f5;border:1px solid var(--line);border-radius:18px;padding:20px}
+.team-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;margin-bottom:18px}
+.team-initials{display:grid;place-items:center;aspect-ratio:4/3;background:#e7f3ed;color:#078e75;font-family:'Manrope Variable',Manrope,Arial,sans-serif;font-size:42px;font-weight:700}
+.team-card h3{font-size:20px;letter-spacing:-.03em;margin:0 0 4px}
+.team-role{color:#067a65;font-weight:700;font-size:13px;margin:0 0 10px}
+.team-card p{font-size:14px;line-height:1.7;color:var(--muted);margin:0}
+.team-card .team-role{color:#067a65}
+
+/* Galerija: bez sivih rubova; široke fotografije preko cijele širine */
+.works-grid{align-items:start}
+.work-card{background:#fff}
+.work-card img{height:auto;aspect-ratio:16/10;object-fit:cover;background:none}
+.work-wide{grid-column:1/-1}
+.work-wide img{aspect-ratio:auto}
+@media(max-width:700px){.work-card img{max-height:none;object-fit:cover}.work-wide img{aspect-ratio:auto}}
+
+/* Kontakt: karta i radno vrijeme */
+.map-link{display:inline-block;margin-top:6px;color:#067a65;font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.hours-row{display:flex;justify-content:space-between;gap:24px;max-width:330px}
+
+/* Oznake koje postoje samo u pregledu dizajnerske grane (ne prikazuju se na produkciji) */
+.placeholder-note{display:block;margin-top:6px;font-size:12px;line-height:1.4;color:#a14a12;font-weight:700}
+.is-placeholder{outline:2px dashed #e0a36f;outline-offset:3px}
+.team h2 em{font-style:normal;color:var(--green)}
+.lab-photo figcaption .placeholder-note{display:block;margin-top:4px;font-size:12px;letter-spacing:0;text-transform:none;color:#a14a12}
+.work-wide img{max-height:360px;object-fit:cover}
+
+/* ===== Višejezičnost: diskretni izbornik jezika (HR ▾) ===== */
+.lang-switch{flex-shrink:0;font-size:13px;font-weight:700;letter-spacing:.04em}
+.lang-switch>summary{padding:10px 6px;color:var(--deep);border-radius:6px}
+.lang-switch>summary:hover{color:var(--green)}
+.lang-switch .dropdown-items{left:auto;right:0;min-width:180px;font-weight:500;letter-spacing:0}
+.lang-switch .dropdown-items a{display:flex;gap:10px;align-items:baseline;font-size:14px}
+.lang-switch .dropdown-items b{min-width:24px;font-size:12px;color:#067a65}
+@media(max-width:1100px){.head{gap:14px}.lang-switch{order:1;margin-left:auto}.menu{order:2}.links{order:3}}
+/* S izbornikom jezika i duljim prijevodima navigacija treba više mjesta: bez prijeloma, izbornik ☰ do 1280 px. */
+.links>a,.links summary{white-space:nowrap}
+.links{gap:26px}
+@media(max-width:1280px){.logo{flex-shrink:0}.links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:20px 25px 25px;box-shadow:0 15px 22px #082b3a18;flex-direction:column;align-items:stretch;gap:17px}.links.open{display:flex}.menu{display:block}.head{gap:14px}.lang-switch{order:1;margin-left:auto}.menu{order:2}.links{order:3}}
+@media(max-width:1280px) and (min-width:761px){.logo{width:220px}}
+/* Mobilni izbornik: podizbornik "Usluge" otvara se ispod i gura ostale stavke prema dolje. */
+@media(max-width:1280px){.links .dropdown-items{position:static;min-width:0;box-shadow:none;border-radius:0;padding:4px 0 4px 14px;margin-top:8px;border-left:2px solid #d8eee6}.links .dropdown-items a{padding:8px 10px}}
+
+/* Društvene mreže (kontakt i podnožje) */
+.social-links{display:flex;flex-wrap:wrap;gap:10px 22px}
+.social-links a{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-weight:600}
+.social-links a:hover{color:var(--green)}
+.social-links svg{color:var(--green)}
+.footer-social{display:flex;gap:10px}
+.footer-social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);color:var(--ink)}
+.footer-social a:hover{color:var(--green);border-color:var(--green)}

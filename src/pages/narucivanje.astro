@@ -36,7 +36,7 @@ form?.addEventListener('submit',async(e)=>{
  if(!(button instanceof HTMLButtonElement)||!status)return;
  button.disabled=true;status.textContent='Slanje upita…';
  const data=Object.fromEntries(new FormData(form).entries());data.privola=Boolean(data.privola);
- try{const response=await fetch('/api/narucivanje',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await response.json();status.textContent=result.message||'Slanje nije uspjelo.';if(response.ok&&result.ok)form.reset()}catch{status.textContent='Slanje nije uspjelo. Nazovite ordinaciju na 099 241 1982.'}finally{button.disabled=false}
+ try{const response=await fetch('/api/narucivanje',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await response.json();status.textContent=result.message||'Slanje nije uspjelo.';if(response.ok&&result.ok)form.reset()}catch{status.textContent='Slanje nije uspjelo. Nazovite ordinaciju na 099 241 1982.'}finally{button.disabled=!consent.checked}
 });
 </script>
 <style>
